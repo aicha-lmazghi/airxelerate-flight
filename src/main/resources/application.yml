@@ -1,0 +1,29 @@
+server:
+  port: 8001
+
+logging:
+  level:
+    root: info
+
+springdoc:
+  packagesToScan: com.axlab.airxelerateflight
+  api-docs:
+    path: /api-docs
+
+spring:
+  flyway:
+    out-of-order: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres?currentSchema=flight
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database: POSTGRESQL
+    show-sql: true
+    hibernate:
+      ddl-auto: validate
+security:
+  jwt:
+    secret-key: 1b90d9da1654f95a8e5413c58f1967b6b6a68ae094d79e6b9f91ea75eb41e893
+    expiration-time: 3600000
