@@ -15,8 +15,8 @@ spring:
     out-of-order: true
   datasource:
     url: jdbc:postgresql://localhost:5432/postgres?currentSchema=flight
-    username: ${DB_USERNAME}
-    password: ${DB_PASSWORD}
+    username: postgres
+    password: admin
     driver-class-name: org.postgresql.Driver
   jpa:
     database: POSTGRESQL
